@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import PostCard from "@/components/PostCard";
-import Texture from "@/components/Texture";
+import Words from "@/components/Words";
 import Page from "@/components/Page";
 import { posts } from "@/content/site";
 
@@ -9,8 +9,8 @@ export const metadata: Metadata = { title: "Blog", description: "Notes from Stud
 export default function Blog() {
   return (
     <Page>
-      <section className="band page-head textured"><Texture /><h1>Blog</h1></section>
-      <section className="band"><div className="posts">{posts.map((p, i) => <PostCard key={p.slug} post={p} index={i} level="h2" />)}</div></section>
+      <section className="band page-head"><h1><Words text="Studio blog" accent={1} /></h1></section>
+      <section className="band journal"><div className="posts">{posts.map((p, i) => <PostCard key={p.slug} post={p} index={i} level="h2" />)}</div></section>
     </Page>
   );
 }

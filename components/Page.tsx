@@ -1,4 +1,5 @@
 import { ViewTransition, type ReactNode } from "react";
+import Motion from "./Motion";
 import Footer from "./Footer";
 
 /** Wraps every page so moving between pages is animated. The motion itself is in globals.css. */
@@ -8,6 +9,7 @@ export default function Page({ children }: { children: ReactNode }) {
       <div className="page">
         <main id="main">{children}</main>
         <Footer />
+        <Motion />
       </div>
     </ViewTransition>
   );

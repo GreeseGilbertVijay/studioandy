@@ -1,11 +1,13 @@
 import Link from "next/link";
 import Contact from "@/components/Contact";
 import Marquee from "@/components/Marquee";
-import Phone from "@/components/Phone";
+import Testimonials from "@/components/Testimonials";
+import Ring from "@/components/Ring";
+import Ghost from "@/components/Ghost";
+import Words from "@/components/Words";
 import PostCard from "@/components/PostCard";
 import ServiceArt from "@/components/ServiceArt";
 import Texture from "@/components/Texture";
-import { Burst, Sticker } from "@/components/Stickers";
 import Page from "@/components/Page";
 import { clients, posts, projects, services, testimonials, testimonialsAreSamples } from "@/content/site";
 
@@ -14,32 +16,30 @@ const tags = ["Digital Marketing", "Social Media", "Branding", "Video & Animatio
 export default function Home() {
   return (
     <Page>
-      <section className="hero textured">
-        <Texture light />
-        <div className="hero-copy">
-          <h1>We don’t just build brands. We help people stop, notice and remember them.</h1>
-          <p className="lead">
-            Every brand has a story worth telling. At Studio Andy, we help you tell yours in your own voice, reach the
-            people who matter and grow, one idea, one post and one video at a time.
-          </p>
-          <div className="row">
-            <Link className="btn dark" href="/#work">See our work</Link>
-            <Link className="btn line" href="/services/">What we do</Link>
-          </div>
+      <section className="hero">
+        <p className="hero-pill">Digital Agency</p>
+        <h1><Words text="We don’t just build brands. We help people stop, notice and remember them." accent={2} /></h1>
+        <p className="lead">
+          Every brand has a story worth telling. At Studio Andy, we help you tell yours in your own voice, reach the
+          people who matter and grow, one idea, one post and one video at a time.
+        </p>
+        <div className="row">
+          <Link className="btn dark" href="/#work">See our work</Link>
+          <Link className="btn line" href="/services/">What we do</Link>
         </div>
         <div className="hero-art">
-          <Phone />
-          <Sticker className="s1"><Burst lines={["Stop", "scrolling."]} fill="#b51a29" ink="#fff" /></Sticker>
-          <Sticker className="s2"><span>We create it.</span></Sticker>
-          <Sticker className="s3"><span>Impossible<br />to ignore</span></Sticker>
+          <Ring />
         </div>
+        <p className="hint" aria-hidden="true">Drag to spin</p>
       </section>
 
-      <ul className="tags" aria-label="What we do">{tags.map((t) => <li key={t}>{t}</li>)}</ul>
+      <div className="tags">
+        {[0, 1, 2, 3].map((n) => <ul key={n} aria-hidden={n > 0} aria-label={n ? undefined : "What we do"}>{tags.map((t) => <li key={t}>{t}</li>)}</ul>)}
+      </div>
 
       <section className="band spot textured">
         <Texture />
-        <h2>We don’t wait for the spotlight. We create it.</h2>
+        <h2><Words text="We don’t wait for the spotlight. We create it." accent={2} /></h2>
         <p className="lead">
           We put people, places and brands in front of the right eyes, with creative ideas and digital marketing that
           really works.
@@ -51,9 +51,11 @@ export default function Home() {
         </div>
       </section>
 
+      <Ghost text="Stop scrolling. Start discovering. " />
+
       <section className="band textured" id="services">
         <Texture light />
-        <div className="head"><h2>Our services</h2><p className="lead">One friendly team for everything your brand needs.</p></div>
+        <div className="head"><h2><Words text="Our services" /></h2><p className="lead">One friendly team for everything your brand needs.</p></div>
         <ul className="cards">
           {services.map((s) => (
             <li key={s.slug}>
@@ -76,7 +78,7 @@ export default function Home() {
 
       <section className="band work textured" id="work">
         <Texture />
-        <div className="head"><h2>Portfolio</h2><p className="lead">Work we’re proud of, made to stop the scroll.</p></div>
+        <div className="head"><h2><Words text="Portfolio" /></h2><p className="lead">Work we’re proud of, made to stop the scroll.</p></div>
         {projects.length ? (
           <ul className="projects">
             {projects.map((p) => (
@@ -102,24 +104,19 @@ export default function Home() {
 
       <section className="clients textured" id="clients">
         <Texture light />
-        <div className="head"><h2>Our clients</h2><p className="lead">Thank you to every brand that trusted us with its story.</p></div>
+        <div className="head"><h2><Words text="Our clients" /></h2><p className="lead">Thank you to every brand that trusted us with its story.</p></div>
         <Marquee names={clients} />
       </section>
 
-      <section className="band words textured">
-        <Texture />
-        <div className="head"><h2>Kind words from the people we’ve worked with</h2>
+      <section className="band words">
+        <div className="head"><h2><Words text="Kind words from the people we’ve worked with" /></h2>
           {testimonialsAreSamples && <p className="draft">Sample quotes for the draft. Real client quotes will replace these before launch.</p>}
         </div>
-        <div className="quotes">
-          {testimonials.map((t) => (
-            <figure key={t.who}><blockquote>“{t.quote}”</blockquote><figcaption><b>{t.who}</b>{t.field}</figcaption></figure>
-          ))}
-        </div>
+        <Testimonials items={testimonials} />
       </section>
 
       <section className="band">
-        <div className="head"><h2>From the blog</h2><Link className="btn line" href="/blog/">All articles</Link></div>
+        <div className="head"><h2><Words text="From the blog" /></h2><Link className="btn line" href="/blog/">All articles</Link></div>
         <div className="posts">{posts.map((p, i) => <PostCard key={p.slug} post={p} index={i} />)}</div>
       </section>
 

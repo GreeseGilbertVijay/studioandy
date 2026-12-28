@@ -31,11 +31,12 @@ export default function Header() {
       </Link>
       <button
         className="menu-btn"
+        aria-label={open ? "Close menu" : "Open menu"}
         aria-expanded={open}
         aria-controls="menu"
         onClick={() => setOpen(!open)}
       >
-        {open ? "Close" : "Menu"}
+        <i /><i />
       </button>
       <nav id="menu" className={open ? "open" : ""} aria-label="Main">
         {links.map(([href, label]) => (
@@ -48,8 +49,9 @@ export default function Header() {
             {label}
           </Link>
         ))}
-        <Link href="/contact/" className="btn dark" onClick={() => setOpen(false)}>Let’s talk</Link>
+        <Link href="/contact/" className="btn dark in-menu" onClick={() => setOpen(false)}>Let’s talk</Link>
       </nav>
+      <Link href="/contact/" className="btn dark cta" onClick={() => setOpen(false)}>Let’s talk</Link>
     </header>
   );
 }

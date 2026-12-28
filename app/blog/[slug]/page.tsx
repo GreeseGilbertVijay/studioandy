@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PostCard, { PostCover } from "@/components/PostCard";
-import Texture from "@/components/Texture";
+import Words from "@/components/Words";
 import Page from "@/components/Page";
 import { excerpt, posts, type Block } from "@/content/site";
 
@@ -38,8 +38,8 @@ export default async function PostPage({ params }: Props) {
   return (
     <Page>
       <article>
-        <header className="band page-head post-head textured"><Texture />
-          <div><p className="tag">{post.tag}</p><h1>{post.title}</h1></div>
+        <header className="band page-head post-head">
+          <div><Link className="back-blog" href="/blog/" transitionTypes={["return-blog"]}>&larr; All articles</Link><p className="tag">{post.tag}</p><h1><Words text={post.title} /></h1></div>
           <PostCover slug={slug} index={at} />
         </header>
         <div className="band prose">{post.body.map((b, i) => <Render key={i} b={b} />)}

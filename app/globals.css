@@ -291,6 +291,11 @@ a{color:inherit}
 .reach svg{width:23px;height:23px;flex:none}
 .contact .reach a{font-size:1.25rem}
 .foot .reach{margin-top:14px}.foot .reach svg{color:var(--field)}
+.foot-copy{font-size:.94rem;padding-right:60px}
+.back-top{position:fixed;z-index:19;right:clamp(14px,2vw,30px);bottom:calc(22px + env(safe-area-inset-bottom));width:clamp(48px,5vw,56px);color:var(--ink);background:white;border-radius:50%;box-shadow:0 4px 18px #17110f26}
+body:has(.cookie) .back-top{top:96px;bottom:auto}
+.back-top path{transition:transform .25s var(--out)}
+.back-top:is(:hover,:focus-visible) path{transform:translateY(-3px)}
 
 /* 404 page */
 .lost{display:grid;justify-items:center;align-content:center;text-align:center;gap:18px;min-height:calc(100svh - 76px);padding-block:clamp(32px,5vw,64px)}

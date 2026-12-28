@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Instrument_Serif, Jost } from "next/font/google";
 import "./globals.css";
+import BackToTop from "@/components/BackToTop";
 import Header from "@/components/Header";
 import CookieConsent from "@/components/CookieConsent";
 import { siteUrl } from "@/content/site";
@@ -26,12 +27,13 @@ const loader =
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning data-scroll-behavior="smooth" className={`${serif.variable} ${body.variable} ${logo.variable}`}>
-      <body>
+      <body id="top">
         {/* Runs before the first paint, on the home page only. The timer is a safety net if the page script fails. */}
         <script dangerouslySetInnerHTML={{ __html: loader }} />
         <a className="skip" href="#main">Skip to content</a>
         <Header />
         {children}
+        <BackToTop />
         <CookieConsent />
       </body>
     </html>

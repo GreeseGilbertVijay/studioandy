@@ -21,7 +21,9 @@ export default function Footer() {
       <Reach />
         </div>
       </div>
-      <p className="foot-copy">© Studio Andy – Digital Agency</p>
+      <div className="foot-copy">
+        <p>© {new Date().getFullYear()} Studio Andy. All rights reserved.</p>
+      </div>
     </footer>
   );
 }

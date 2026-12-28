@@ -1,0 +1,177 @@
+[
+  {
+    "slug": "digital-marketing",
+    "name": "Digital Marketing",
+    "intro": "A clear plan to get your brand noticed online and turn that attention into real enquiries.",
+    "items": [
+      "Digital Marketing Strategy",
+      "Brand Awareness Campaigns",
+      "Performance Marketing",
+      "Lead Generation",
+      "Online Reputation Management",
+      "Marketing Consultation"
+    ]
+  },
+  {
+    "slug": "social-media-management",
+    "name": "Social Media Management",
+    "intro": "We run your pages as if they were our own: planning, posting, replying and reporting, so you can focus on your business.",
+    "items": [
+      "Instagram Management",
+      "Facebook Management",
+      "LinkedIn Management",
+      "YouTube Management",
+      "Content Calendar Planning",
+      "Social Media Strategy",
+      "Community Management",
+      "Page Setup & Optimisation",
+      "Analytics & Reporting"
+    ]
+  },
+  {
+    "slug": "social-media-advertising",
+    "name": "Social Media Advertising",
+    "intro": "Smart ads on the platforms your customers already use, tracked and tuned so every rupee works harder.",
+    "items": [
+      "Meta Ads (Facebook & Instagram)",
+      "Google Ads",
+      "YouTube Advertising",
+      "LinkedIn Advertising",
+      "Lead Generation Campaigns",
+      "Traffic & Conversion Campaigns",
+      "Retargeting Campaigns",
+      "Ad Campaign Optimisation"
+    ]
+  },
+  {
+    "slug": "branding-and-creative-designing",
+    "name": "Branding & Creative Designing",
+    "intro": "From your first logo to your last brochure, we make everything look and feel like one family.",
+    "items": [
+      "Logo Design",
+      "Brand Identity Design",
+      "Brand Guidelines",
+      "Graphic Designing",
+      "Social Media Creatives",
+      "Poster & Flyer Designing",
+      "Brochure & Catalogue Design",
+      "Packaging Design",
+      "Menu Designing",
+      "Corporate Profile Design"
+    ]
+  },
+  {
+    "slug": "photography-and-videography",
+    "name": "Photography & Videography",
+    "intro": "Photos and films that show your products, your place and your people at their very best.",
+    "items": [
+      "Product Photography",
+      "Food Photography",
+      "Commercial Photography",
+      "Event Photography",
+      "Promotional Videos",
+      "Corporate Videos",
+      "Brand Films",
+      "Reels & Short-form Video Production",
+      "Cinematic Videography",
+      "Drone Videography",
+      "Interview & Testimonial Videos"
+    ]
+  },
+  {
+    "slug": "video-editing-animation-and-vfx",
+    "name": "Video Editing, Animation & VFX",
+    "intro": "Raw clips turned into videos, animations and effects that make people stop and watch.",
+    "items": [
+      "Social Media Video Editing",
+      "Promotional Video Editing",
+      "2D Animation",
+      "3D Animation",
+      "Motion Graphics",
+      "Logo Animation",
+      "Explainer Videos",
+      "Product Animation",
+      "Visual Effects (VFX)",
+      "AI Video Production"
+    ]
+  },
+  {
+    "slug": "website-design-and-development",
+    "name": "Website Design & Development",
+    "intro": "Websites that look good, load fast and make it easy for people to get in touch.",
+    "items": [
+      "Website Design",
+      "Website Development",
+      "E-commerce Website Development",
+      "Landing Page Development",
+      "Portfolio Website Development",
+      "Website Redesign",
+      "Website Maintenance",
+      "UI/UX Design",
+      "Domain & Hosting Assistance"
+    ]
+  },
+  {
+    "slug": "seo-and-content-marketing",
+    "name": "SEO & Content Marketing",
+    "intro": "Be found when people search, and give them something worth reading when they arrive.",
+    "items": [
+      "Search Engine Optimisation (SEO)",
+      "On-page SEO",
+      "Off-page SEO",
+      "Technical SEO",
+      "Local SEO",
+      "Keyword Research",
+      "Google Business Profile Optimisation",
+      "Content Strategy",
+      "Copywriting",
+      "Blog Writing",
+      "Website Content Writing",
+      "Scriptwriting",
+      "Brand Storytelling"
+    ]
+  },
+  {
+    "slug": "influencer-marketing-and-public-relations",
+    "name": "Influencer Marketing & Public Relations",
+    "intro": "The right voices, the right stories, and your brand in front of people who trust them.",
+    "items": [
+      "Influencer Marketing",
+      "Creator Collaborations",
+      "Influencer Campaign Management",
+      "Brand Partnerships",
+      "Public Relations",
+      "User-Generated Content (UGC)",
+      "Online Brand Promotions"
+    ]
+  },
+  {
+    "slug": "event-marketing-and-campaign-management",
+    "name": "Event Marketing & Campaign Management",
+    "intro": "From the first teaser to the final thank-you, we make your launch or event feel big.",
+    "items": [
+      "Event Marketing",
+      "Event Branding",
+      "Product Launch Campaigns",
+      "Promotional Campaigns",
+      "Event Photography & Videography",
+      "Experiential Marketing",
+      "Exhibition & Activation Branding",
+      "On-ground Promotions"
+    ]
+  },
+  {
+    "slug": "ai-powered-creative-solutions",
+    "name": "AI-Powered Creative Solutions",
+    "intro": "Fresh ideas and faster visuals with the help of AI, always guided by real people and real taste.",
+    "items": [
+      "AI Image Generation",
+      "AI Video Generation",
+      "AI Voiceovers",
+      "AI-Powered Content Creation",
+      "AI Creative Campaigns",
+      "AI Product Visualisation",
+      "AI-Assisted Marketing Solutions"
+    ]
+  }
+]

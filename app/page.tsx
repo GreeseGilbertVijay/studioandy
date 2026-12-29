@@ -30,7 +30,6 @@ export default function Home() {
         <div className="hero-art">
           <Ring />
         </div>
-        <p className="hint" aria-hidden="true">Drag to spin</p>
       </section>
 
       <div className="tags">
